@@ -6,6 +6,7 @@
   - DELETE /api/session - logout
   
   - GET /api/users/:userId - returns user information
+  - POST /api/users/new - signup user
   
   - GET /api/projects - return all projects
   - POST /api/projects/new - creates new project
@@ -35,6 +36,5 @@
   - /#/projects/:projectId
   - /#/projects/:projectId/rewards
   - /#/user
-  - /#/user/new
   - /#/categories
   - /#/categories/:categoryId
