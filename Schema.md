@@ -57,4 +57,4 @@ Projects
 - has many users backing through backings
 
 Rewards
--belongs to project
+- belongs to project
