@@ -52,7 +52,7 @@
   },
   ui: { loading: true/false },
   errors: { 
-    login: [incorrect login info],
+    session: [incorrect auth info],
     project: [project name cannot be blank],
     reward: [reward cannot be blank],
     backing: [backing amount cannot be 0] 
