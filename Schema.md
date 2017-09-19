@@ -17,14 +17,15 @@
 | id | integer | not null, primary key |
 | name | string | not null, indexed |
 | description | string | not null |
-| user_id | integer | not null, indexed |
+| user_id | integer | not null, indexed, foreign key |
+| category_id | integer | not null, indexed, foreign key |
 
 **Rewards**
 
 | column name | data type | details |
 |----------|----------|------------|
 | id | integer | not null, primary key |
-| project_id | integer | not null |
+| project_id | integer | not null, foreign key |
 | reward | string | not null |
 | amount | integer | not null |
 
@@ -32,8 +33,8 @@
 
 | column name | data type | details |
 |----------|----------|------------|
-| user_id | integer | not null, indexed |
-| project_id  | integer | not null, indexed |
+| user_id | integer | not null, indexed, foreign key |
+| project_id  | integer | not null, indexed, foreign key |
 | amount | integer | not null |
 
 **Categories**
@@ -43,9 +44,17 @@
 | id | integer | not null, indexed, primary key |
 | name | string | not null, unique |
 
-**Project Category**
+## Associations
+User
+- has many backings
+- has many projects
+- has many backed projects through backings
 
-| column name | data type | details |
-|----------|----------|------------|
-| project_id | integer | not null, indexed |
-| category_id | integer | not null, indexed |
+Projects
+- belongs to user
+- belongs to category
+- has many backings
+- has many users backing through backings
+
+Rewards
+-belongs to project
