@@ -15,9 +15,12 @@
 | column name | data type | details |
 |----------|----------|------------|
 | id | integer | not null, primary key |
-| name | string | not null, indexed |
-| description | string | not null |
+| title | string | not null, indexed |
+| description | text | not null |
+| about | text | not null |
 | user_id | integer | not null, indexed, foreign key |
+| goal_amount | integer | not null |
+| end_date | date | not null |
 | category_id | integer | not null, indexed, foreign key |
 
 **Rewards**
